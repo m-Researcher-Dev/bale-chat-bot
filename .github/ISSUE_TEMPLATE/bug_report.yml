@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a reproducible problem in this project.
+title: "[Bug]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping improve this project. Please remove private information, tokens, and personal data before submitting."
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Which release, version, or commit are you using?
+      placeholder: "e.g. main @ abc1234"
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, runtime version, and relevant dependencies.
+      placeholder: "Windows 11, Python 3.11, ..."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide clear, minimal steps to reproduce the issue.
+      placeholder: "1. ...\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      placeholder: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      placeholder: What happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs or screenshots
+      description: Redact credentials, tokens, private URLs, and personal information.
+      render: text
+    validations:
+      required: false
