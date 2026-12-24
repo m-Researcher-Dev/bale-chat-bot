@@ -51,7 +51,7 @@ git clone https://github.com/m-Researcher-Dev/bale-chat-bot.git
 cd bale-chat-bot
 python -m venv .venv
 .venv\Scripts\activate
-pip install -e .
+pip install balethon openai
 ```
 
 Configure the bot using the settings in `config.py` or your deployment-specific configuration. Provide your own Bale bot token and AI provider key; never commit real credentials.
