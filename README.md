@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="assets/gapgpt-banner.svg" alt="bale-chat-bot project banner" width="100%">
+
+</div>
+
+<div align="center">
+
 # 🤖 GapGPT Multi-Chat
 
 **A multi-thread AI chatbot for the Bale platform, powered by OpenAI-compatible models through GapGPT.**
