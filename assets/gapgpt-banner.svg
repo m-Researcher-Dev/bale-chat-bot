@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="300" viewBox="0 0 1400 300" role="img" aria-labelledby="t d">
+<title id="t">GAPGPT MULTI-CHAT</title><desc id="d">Independent AI conversation threads for Bale</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#211536"/><stop offset="1" stop-color="#0b1020"/></linearGradient><linearGradient id="a"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><pattern id="p" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern></defs>
+<rect width="1400" height="300" rx="24" fill="url(#g)"/><rect width="1400" height="300" rx="24" fill="url(#p)"/>
+<circle cx="1170" cy="145" r="180" fill="#a78bfa" opacity=".12"/><path d="M940 0v75h80v70h120v-55h110M1080 300v-55h100v-70h120" fill="none" stroke="#a78bfa" stroke-opacity=".5" stroke-width="2"/>
+<text x="82" y="126" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="2">GAPGPT MULTI-CHAT</text>
+<rect x="84" y="153" width="110" height="5" rx="3" fill="url(#a)"/>
+<text x="84" y="207" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23">Independent AI conversation threads for Bale</text>
+<circle cx="1215" cy="145" r="65" fill="none" stroke="url(#a)" stroke-width="3"/><circle cx="1215" cy="145" r="42" fill="none" stroke="#a78bfa" stroke-opacity=".7" stroke-width="2"/><path d="M1150 145h130M1215 80v130" stroke="#a78bfa" stroke-opacity=".45" stroke-width="2"/>
+</svg>
